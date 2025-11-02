@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>toggle button</title>
+    <style>
+        .container{
+            height: 100vh;
+            width: 100%;
+        }
+        nav{
+            height: 60px;
+            width: 100%;
+            background-color: antiquewhite;
+        }
+        .toggle-container{
+            height: 40px;
+            width: 80px;
+            background-color: gray;
+            border-radius: 40px;
+            align-items: center;
+        }
+        .toggleBtn{
+            height: 35px;
+            width: 35px;
+            appearance: none;
+            background-color: black;
+            border-radius: 50%;
+        }
+        .toggleBtn:checked{
+            transform: translateX(40px);
+            background-color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <div class="toggle-container">
+                <input type="checkbox" name="" id="" class="toggleBtn">
+            </div>
+        </nav>
+    </div>
+    <script>
+        let container=document.querySelector('.container')
+        let toggleBtn=document.querySelector('.toggleBtn')
+        toggleBtn.addEventListener('change',()=>{
+            if(toggleBtn.checked){
+                container.style.backgroundColor='black'
+            }
+            else{
+                container.style.backgroundColor='white'
+                
+            }
+        })
+    </script>
+</body>
+</html>
